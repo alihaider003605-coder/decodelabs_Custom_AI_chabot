@@ -1,6 +1,6 @@
 # Custom AI Chatbot with Memory
 
-DecodeLabs Generative AI Internship — Project 1 (Batch 2026)
+- DecodeLabs Generative AI Internship — Project 1 (Batch 2026)
 
 A console chatbot that remembers previous messages during a live session by
 maintaining an in-memory conversation history and sending it with every
